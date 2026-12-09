@@ -87,7 +87,7 @@ python -m src.download_data --source hf
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/dr-grading.git
+git clone https://github.com/Djakh/dr-grading.git
 cd dr-grading
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt                          # exact versions: requirements-lock.txt

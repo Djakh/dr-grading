@@ -22,9 +22,9 @@ const GRADE_COLORS = ["4C9F70", "E3B23C", "E07B28", "C8423B", "7A2E8E"];
 const MODEL_COLORS = { resnet50: "2A6FDB", efficientnet_b0: "E07B28", vit_b16: "2E9E6A" };
 
 const META = {
-  student: "[Student Name]",
-  supervisor: "[Supervisor Name]",
-  uni: "[University / Faculty]",
+  student: "Bositxonov Shoxjahon",
+  supervisor: "Maxmudjanov Sarvar",
+  uni: "AI, group 210-25",
 };
 
 function newDeck(title) {

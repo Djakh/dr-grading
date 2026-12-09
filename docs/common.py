@@ -7,11 +7,12 @@ import pandas as pd
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 R = lambda *p: os.path.join(ROOT, *p)  # noqa: E731
 
-AUTHOR = "[Student Name]"
-UNIVERSITY = "[University / Faculty]"
-SUPERVISOR = "[Supervisor Name]"
-COURSE = "Deep Learning for Medical Image Analysis - Project Variant 1"
-REPO_URL = "https://github.com/[your-username]/dr-grading"
+AUTHOR = "Bositxonov Shoxjahon"
+GROUP = "210-25"
+FIELD = "Artificial Intelligence (AI)"
+UNIVERSITY = "TATU"
+SUPERVISOR = "Maxmudjanov Sarvar"
+REPO_URL = "https://github.com/Djakh/dr-grading"
 SHORT = ["No DR", "Mild", "Moderate", "Severe", "PDR"]
 CLASS_NAMES = ["No DR", "Mild", "Moderate", "Severe", "Proliferative DR"]
 KEYS = ["resnet50", "efficientnet_b0", "vit_b16"]
@@ -206,7 +207,7 @@ def render_pdf(html, css, out_pdf, header_title="", page_numbers=True):
 
 
 def cover(kicker, title, subtitle, extra_rows=()):
-    rows = [("Student", AUTHOR), ("Supervisor", SUPERVISOR), ("Institution", UNIVERSITY), ("Course", COURSE)]
+    rows = [("Student", AUTHOR), ("Group", GROUP), ("Field", FIELD), ("Supervisor", SUPERVISOR)]
     rows += list(extra_rows)
     t = "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in rows)
     return (f'<div class="cover"><div class="kicker">{kicker}</div><div class="title">{title}</div>'
