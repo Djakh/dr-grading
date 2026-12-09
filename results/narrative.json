@@ -1,0 +1,47 @@
+{
+  "best_key": "efficientnet_b0",
+  "summary_extra": "All models reach a referable-DR AUC of at least 0.966, i.e. the clinically most important decision (grade &ge; 2) is made reliably, while the fine-grained minority grades remain hard: mean recall is 0.40 for Severe and 0.48 for PDR. ViT-B/16 ranked second (0.660 macro-F1: -0.027 relative to EfficientNet-B0, +0.020 relative to ResNet50) and had the highest macro ROC-AUC (0.927) when only its last block was fine-tuned; the transformer is therefore competitive with, but not clearly better than, the CNNs on 2,614 training images. EfficientNet-B0 is also the fastest model (16 ms per image on CPU, 9x faster than ViT-B/16).",
+  "curves_points": [
+    "CNNs peak early (ResNet50 ep 6/12, EfficientNet-B0 ep 5/15) then over-fit; best checkpoint kept",
+    "ViT-B/16 learns slowly, smallest train/val gap, still improving at epoch 10",
+    "Validation macro-F1 is noisy: 1 Severe image = 3.6 recall points"
+  ],
+  "comparison_points": [
+    "EfficientNet-B0 best on macro-F1 (0.687); accuracy 0.81-0.82 hides minority-grade errors",
+    "Referable DR (grade >= 2) is reliable: AUC 0.966-0.982 for all models",
+    "ViT-B/16 2nd on macro-F1 (0.660) but best macro ROC-AUC (0.927); ResNet50 best referable-DR AUC"
+  ],
+  "cm_points": [
+    "74% of errors are between adjacent grades",
+    "Top confusion: Moderate -> Mild, then PDR -> Moderate",
+    "Hardest grades: Severe (mean recall 0.40) and PDR (0.48)",
+    "No DR recall 0.98: healthy eyes almost solved"
+  ],
+  "cm_caption": "Errors concentrate next to the diagonal (74% adjacent-grade). PDR and Severe are mostly predicted as Moderate; Mild and Moderate are confused in both directions.",
+  "roc_points": [
+    "No DR ROC-AUC > 0.99 for every model.",
+    "Severe and PDR have the lowest AUC and PR-AUC; PR curves expose rare-grade weakness."
+  ],
+  "conclusion_points": [
+    "EfficientNet-B0: best macro-F1 0.687, QWK 0.894",
+    "All models: referable-DR AUC >= 0.966",
+    "Bottleneck = Severe/PDR at 224 px, not the architecture",
+    "EfficientNet-B0 fastest on CPU (16 ms)"
+  ],
+  "error_caption": "Confusion matrix of EfficientNet-B0 (left), ROC curves and learning curves. 74% of errors are adjacent-grade; Severe/PDR -> Moderate dominate.",
+  "xai_points": [
+    "Correct: heat on exudates and haemorrhages (e.g. macular exudate ring)",
+    "Errors: lesions too small at 224 px (PDR vessels), dark images, crop-edge artefacts",
+    "CAM mass on retina (uniform = 69%): ResNet50 85%, EfficientNet 67%, ViT 76%",
+    "Best-scoring EfficientNet uses border regions most - possible shortcut"
+  ],
+  "xai_notes": "Row 1: PDR, all models look at haemorrhages and exudates; EfficientNet correct. Row 2: Moderate, all on the macular exudate ring. Row 3: PDR predicted Mild/Moderate - neovascularisation too small at 224 px. Row 4: PDR predicted Moderate - focus on exudates near the disc. Quantitatively ResNet50 keeps 85% of Grad-CAM mass on the retina vs. a 69% uniform baseline; EfficientNet-B0 only 67% - a shortcut warning.",
+  "limitations_short": [
+    "single dataset, one grader, no patient IDs",
+    "partial fine-tuning on CPU at 224 px"
+  ],
+  "future_short": [
+    "full GPU fine-tuning at 384-512 px, ordinal loss",
+    "external validation (Messidor-2, IDRiD), foundation models"
+  ]
+}

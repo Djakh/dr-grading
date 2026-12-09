@@ -1,0 +1,16 @@
+{
+  "model": "vit_b16",
+  "lr": 3e-05,
+  "epochs": 15,
+  "seed": 42,
+  "batch_size": 32,
+  "weight_decay": 0.05,
+  "warmup_epochs": 2,
+  "label_smoothing": 0.05,
+  "class_weight_power": 0.5,
+  "drop_rate": 0.2,
+  "optimizer": "AdamW",
+  "scheduler": "cosine with linear warm-up",
+  "input_size": 224,
+  "loss": "class-weighted cross-entropy (w_c ~ n_c^-0.5) with label smoothing 0.05"
+}

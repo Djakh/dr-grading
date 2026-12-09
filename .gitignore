@@ -1,0 +1,11 @@
+data/raw/
+data/processed/
+cache/
+checkpoints/*.pt
+app/examples/*
+!app/examples/README.md
+logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.gradio/

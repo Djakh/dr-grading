@@ -1,0 +1,33 @@
+{
+  "n_images": 3662,
+  "n_duplicate_pairs": 149,
+  "n_images_in_duplicate_groups": 272,
+  "n_duplicate_groups": 132,
+  "n_groups_with_conflicting_labels": 37,
+  "n_images_in_conflicting_groups": 79,
+  "phash_candidate_max_dist": 8,
+  "vessel_corr_min": 0.5,
+  "split_counts": {
+    "train": {
+      "0": 1289,
+      "1": 264,
+      "2": 713,
+      "3": 137,
+      "4": 211
+    },
+    "val": {
+      "0": 258,
+      "1": 53,
+      "2": 143,
+      "3": 28,
+      "4": 42
+    },
+    "test": {
+      "0": 258,
+      "1": 53,
+      "2": 143,
+      "3": 28,
+      "4": 42
+    }
+  }
+}

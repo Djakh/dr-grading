@@ -1,0 +1,19 @@
+{
+  "resnet50": {
+    "mean_cam_energy_inside_disc": 0.8459912979602814,
+    "std": 0.03783149358653047,
+    "pct_images_lt_80pct_inside": 7.000000000000001
+  },
+  "efficientnet_b0": {
+    "mean_cam_energy_inside_disc": 0.6655238036811352,
+    "std": 0.096640116022032,
+    "pct_images_lt_80pct_inside": 90.0
+  },
+  "vit_b16": {
+    "mean_cam_energy_inside_disc": 0.7552907904982566,
+    "std": 0.19015754479290883,
+    "pct_images_lt_80pct_inside": 51.0
+  },
+  "mean_disc_area_fraction": 0.6919815250318878,
+  "n_images": 200
+}

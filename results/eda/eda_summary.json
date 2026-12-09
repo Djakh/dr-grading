@@ -1,0 +1,103 @@
+{
+  "class_counts": {
+    "No DR": 1805,
+    "Mild": 370,
+    "Moderate": 999,
+    "Severe": 193,
+    "Proliferative DR": 295
+  },
+  "class_pct": {
+    "No DR": 49.29,
+    "Mild": 10.1,
+    "Moderate": 27.28,
+    "Severe": 5.27,
+    "Proliferative DR": 8.06
+  },
+  "imbalance_ratio_max_min": 9.35,
+  "n_images": 3662,
+  "n_distinct_resolutions": 17,
+  "top_resolutions": {
+    "1050x1050": 974,
+    "2416x1736": 638,
+    "2588x1958": 533,
+    "3216x2136": 410,
+    "2048x1536": 351,
+    "819x614": 287,
+    "3388x2588": 141,
+    "1504x1000": 92,
+    "1844x1226": 61,
+    "4288x2848": 52
+  },
+  "width_range": [
+    474,
+    4288
+  ],
+  "height_range": [
+    358,
+    2848
+  ],
+  "median_size": [
+    2144,
+    1536
+  ],
+  "file_mb_mean": 2.24,
+  "quality": {
+    "sharpness_p05": 10.41,
+    "n_blurry_p05": 184,
+    "n_dark_lt40": 171,
+    "n_overexposed_gt170": 0,
+    "blurry_by_grade": {
+      "No DR": 43,
+      "Mild": 14,
+      "Moderate": 95,
+      "Severe": 11,
+      "PDR": 21
+    },
+    "brightness_median": 76.2
+  },
+  "centroid_cosine_distance": {
+    "No DR-Mild": 0.0995,
+    "No DR-Moderate": 0.1095,
+    "No DR-Severe": 0.1503,
+    "No DR-PDR": 0.1299,
+    "Mild-Moderate": 0.0151,
+    "Mild-Severe": 0.044,
+    "Mild-PDR": 0.0233,
+    "Moderate-Severe": 0.0108,
+    "Moderate-PDR": 0.0068,
+    "Severe-PDR": 0.0123
+  },
+  "split": {
+    "n_images": 3662,
+    "n_duplicate_pairs": 149,
+    "n_images_in_duplicate_groups": 272,
+    "n_duplicate_groups": 132,
+    "n_groups_with_conflicting_labels": 37,
+    "n_images_in_conflicting_groups": 79,
+    "phash_candidate_max_dist": 8,
+    "vessel_corr_min": 0.5,
+    "split_counts": {
+      "train": {
+        "0": 1289,
+        "1": 264,
+        "2": 713,
+        "3": 137,
+        "4": 211
+      },
+      "val": {
+        "0": 258,
+        "1": 53,
+        "2": 143,
+        "3": 28,
+        "4": 42
+      },
+      "test": {
+        "0": 258,
+        "1": 53,
+        "2": 143,
+        "3": 28,
+        "4": 42
+      }
+    }
+  }
+}

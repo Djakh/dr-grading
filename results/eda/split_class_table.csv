@@ -1,0 +1,4 @@
+split,No DR,Mild,Moderate,Severe,PDR
+train,1289,264,713,137,211
+val,258,53,143,28,42
+test,258,53,143,28,42
